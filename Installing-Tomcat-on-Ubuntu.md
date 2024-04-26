@@ -6,7 +6,7 @@
 
 1. Launch your ubuntu instance and login to it
 
-2. Install java in it. Follow the  link on [How to Install Java on Ubuntu OS](https://github.com/kloudblogs/How-To-Install/wiki/Installing-Tomcat-on-Ubuntu).
+2. Install java in it. Follow the  link on [How to Install Java on Ubuntu OS](https://github.com/kloudblogs/How-To-Install/wiki/How-to-Install-Java-on-Ubuntu).
 
 3. Move to /opt directory by running below command
 
