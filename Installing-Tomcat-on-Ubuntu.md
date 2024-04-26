@@ -46,7 +46,7 @@
 
 11. If you are running an EC2 instance for this tomcat server make sure to allow 8080 custom TCP port in security group inbound rule. Tomcat's default port is 8080.
 
-12. Now type http://<host-ip>:8080 in your browser and you can see your tomcat running.
+12. Now type **http://host-ip:8080** in your browser and you can see your tomcat running.
 
  
   
