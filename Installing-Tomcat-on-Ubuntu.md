@@ -125,5 +125,44 @@ Let's see the step by step by step guide on how to install tomcat on ubuntu.
    
 <img width="566" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/5375925c-4687-4afc-88d3-11aa0fc193c4">
 
+21. Now move inside tomcat conf directory 
+   
 
+    `cd /opt/tomcat10/conf`
+
+22. Now edit tomcat-users.xml file. Remove everything from the file and add below content.
+     To remove everything 
+     `>tomcat-users.xml`
+     Now run 
+     `vim tomcat-users.xml`
+
+   and add below content and save and quit.
+
+      `<tomcat-users>`
+        `<role rolename="manager-gui"/>`
+        `<user username="admin" password="admin" roles="manager-gui, manager-script, manager-admin, manager-status"/>`
+     `</tomcat-users>`
+
+23. Now refresh the page and use Username: admin and Password: admin. Now you should see a page like 
+
+<img width="931" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/e708e582-d175-444e-903d-3b8aeeb459d6">
+
+25. Now lets download a sample webapp inside webapp's directory
+  
+   [Hello World War file](https://raw.githubusercontent.com/aeimer/java-example-helloworld-war/master/dist/helloworld.war)
+   
+
+   Move inside webapp directory 
+   `cd /opt/tomcat10/webapps`
+and run
+   `wget https://raw.githubusercontent.com/aeimer/java-example-helloworld-war/master/dist/helloworld.war`
+ 
+and refresh your tomcat page. You should see something like 
+<img width="480" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/5767e57a-fbe1-4145-8b5b-b17a6d5245e5">
+
+Congratulation !!! Now your app is up and running. 
+If you find these helpful please share this with your friends and Pls subscribe to our channel for more such awesome videos.
+[KloudBlogs Youtube](https://www.youtube.com/channel/UC20BeSrJP2LOrrfKbvxN8dQ)
+
+<img width="821" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/d6703e74-5356-485e-8ce6-0e0f843e021c">
 
