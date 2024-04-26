@@ -48,5 +48,82 @@ Let's see the step by step by step guide on how to install tomcat on ubuntu.
   
 <img width="782" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/ef7045da-c36d-40ca-852b-b30e87393100">
 
+13. Now if you will click on Manager App , you will get 403 Access Denied.
+
+14. To mitigate the above error go inside webapps manager section by running below command
+    
+
+    `cd /opt/tomcat10/webapps/manager/META-INF`
+
+15. Now edit context.xml by running below command
+   
+
+   `vim context.xml`
+
+16. You will see something like 
+    
+    `<!--`
+  `Licensed to the Apache Software Foundation (ASF) under one or more`
+  `contributor license agreements.  See the NOTICE file distributed with`
+  `this work for additional information regarding copyright ownership.`
+  `The ASF licenses this file to You under the Apache License, Version 2.0`
+  `(the "License"); you may not use this file except in compliance with`
+  `the License.  You may obtain a copy of the License at`
+
+      `http://www.apache.org/licenses/LICENSE-2.0`
+
+  `Unless required by applicable law or agreed to in writing, software`
+  `distributed under the License is distributed on an "AS IS" BASIS,`
+  `WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.`
+  `See the License for the specific language governing permissions and`
+  `limitations under the License.`
+`-->`
+`<Context antiResourceLocking="false" privileged="true" >`
+  `<CookieProcessor className="org.apache.tomcat.util.http.Rfc6265CookieProcessor"`
+                   `sameSiteCookies="strict" />`
+  `<Valve className="org.apache.catalina.valves.RemoteAddrValve"`
+         `allow="127\.\d+\.\d+\.\d+|::1|0:0:0:0:0:0:0:1" />`
+  `<Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer|Long|Number|String)|org\.apache\.catalina\.filters\.CsrfPreventionFilter\$LruCache(?:\)?|java\.util\.(?:Linked)?HashMap"/>`
+`</Context>`
+
+17. Now change Valve value to allow everything . So the edited version will be 
+
+
+  ` <!--`
+  `Licensed to the Apache Software Foundation (ASF) under one or more`
+  `contributor license agreements.  See the NOTICE file distributed with`
+  `this work for additional information regarding copyright ownership.`
+  `The ASF licenses this file to You under the Apache License, Version 2.0`
+  `(the "License"); you may not use this file except in compliance with`
+  `the License.  You may obtain a copy of the License at`
+
+      `http://www.apache.org/licenses/LICENSE-2.0`
+
+  `Unless required by applicable law or agreed to in writing, software`
+  `distributed under the License is distributed on an "AS IS" BASIS,`
+  `WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.`
+  `See the License for the specific language governing permissions and`
+  `limitations under the License.`
+`-->`
+`<Context antiResourceLocking="false" privileged="true" >`
+  `<CookieProcessor className="org.apache.tomcat.util.http.Rfc6265CookieProcessor"`
+                   `sameSiteCookies="strict" />`
+  `<Valve className="org.apache.catalina.valves.RemoteAddrValve"`
+         `allow=".*" />`
+  `<Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer|Long|Number|String)|org\.apache\.catalina\.filters\.CsrfPreventionFilter\$LruCache(?:\)?|java\.util\.(?:Linked)?HashMap"/>`
+`</Context>`
+
+18. Now save the file. 
+
+19. Saved context.xml looks like 
+
+   
+<img width="545" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/c1f8bb14-edfb-45d6-9516-5eb0676661dd">
+
+20. Now if you will refresh your tomcat home page it will ask for credentials.
+
+   
+<img width="566" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/5375925c-4687-4afc-88d3-11aa0fc193c4">
+
 
 
