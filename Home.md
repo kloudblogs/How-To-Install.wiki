@@ -1,1 +1,1 @@
-Welcome to the How-To-Install wiki!
+This wiki demonstrates how to install different software in different OS.
