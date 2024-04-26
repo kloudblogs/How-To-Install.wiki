@@ -2,7 +2,7 @@
 
 <img width="600" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/354a0627-c6a3-4db6-be07-63da6218c017">
 
-Let's see the step by step by step guide on how to install tomcat on ubuntu.
+**# Let's see the step by step by step guide on how to install tomcat on ubuntu.**
 
 1. Launch your ubuntu instance and login to it
 
