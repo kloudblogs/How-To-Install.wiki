@@ -30,6 +30,6 @@ In this document we will see a step by step guide on how to install java on ubun
 
 8. To uninstall java from ubuntu use below command and if prompted press Y
 
-  ` sudo apt-get purge openjdk-\* icedtea-\* icedtea6-\*`
+  ` sudo apt-get purge openjdk-\* `
 
    
