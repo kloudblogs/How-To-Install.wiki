@@ -35,7 +35,7 @@
 8. If you are running Jenkins in an EC2 instance make sure to allow inbound traffic on port 8080 in your instance's security group.
 
 9. Now open your browser and type
-   http:<host-ip>:8080
+   http:host-ip:8080
 
 10. Now you should see your Jenkins instance up and running 
 
