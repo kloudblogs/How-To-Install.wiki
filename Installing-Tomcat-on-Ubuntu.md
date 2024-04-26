@@ -14,6 +14,9 @@ Let's see the step by step by step guide on how to install tomcat on ubuntu.
 
     https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.23/bin/apache-tomcat-10.1.23.tar.gz
 
+<img width="534" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/71b24e62-54d2-4dcc-8590-e74bb3f8d68e">
+
+
 6. Now use wget to download tomcat
    
    `sudo wget https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.23/bin/apache-tomcat-10.1.23.tar.gz`
