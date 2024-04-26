@@ -142,10 +142,10 @@
 
    and add below content and save and quit.
 
-      `<tomcat-users>`
-        `<role rolename="manager-gui"/>`
-        `<user username="admin" password="admin" roles="manager-gui, manager-script, manager-admin, manager-status"/>`
-     `</tomcat-users>`
+       <tomcat-users>
+         <role rolename="manager-gui"/>
+         <user username="admin" password="admin" roles="manager-gui, manager-script, manager-admin, manager-status"/>
+      </tomcat-users>
 
 23. Now refresh the page and use Username: admin and Password: admin. Now you should see a page like 
 
