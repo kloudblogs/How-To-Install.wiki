@@ -16,16 +16,20 @@ In this document we will see a step by step guide on how to install java on ubun
     `sudo apt-get update`
 5. Then run below command and if prompted press Y
 
- `sudo apt-get install openjdk-17-jre`
+    `sudo apt-get install openjdk-17-jre`
 
 6. Now verify if java has been installed by running below command
-    `java -version`
+
+     `java -version`
+
 7. Now you should see something like below if java has been properly installed. 
+
   `openjdk version "17.0.10" 2024-01-16`
   `OpenJDK Runtime Environment (build 17.0.10+7-Ubuntu-122.04.1)`
   `OpenJDK 64-Bit Server VM (build 17.0.10+7-Ubuntu-122.04.1, mixed mode, sharing)`
 
 8. To uninstall java from ubuntu use below command and if prompted press Y
- ` sudo apt-get purge openjdk-\* icedtea-\* icedtea6-\*`
+
+  ` sudo apt-get purge openjdk-\* icedtea-\* icedtea6-\*`
 
    
