@@ -12,8 +12,19 @@ SonarQube is an open-source platform used for continuous inspection of code qual
 
 In a CI/CD pipeline, SonarQube plays several crucial roles:
 
-Code Quality Analysis: SonarQube analyzes your codebase and provides detailed reports on code quality metrics, such as code duplication, complexity, and maintainability.
-Bugs and Vulnerabilities Detection: SonarQube identifies potential bugs, security vulnerabilities, and code smells in your code, allowing developers to address them early in the development process.
-Integration with CI/CD Tools: SonarQube integrates seamlessly with popular CI/CD tools like Jenkins, GitLab CI/CD, and Azure DevOps, enabling automatic code analysis as part of the build and deployment process.
-Continuous Feedback: By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback on code quality, allowing them to make informed decisions and prioritize technical debt reduction efforts.
+Code Quality Analysis: 
+
+SonarQube analyzes your codebase and provides detailed reports on code quality metrics, such as code duplication, complexity, and maintainability.
+
+Bugs and Vulnerabilities Detection: 
+
+SonarQube identifies potential bugs, security vulnerabilities, and code smells in your code, allowing developers to address them early in the development process.
+
+Integration with CI/CD Tools: 
+
+SonarQube integrates seamlessly with popular CI/CD tools like Jenkins, GitLab CI/CD, and Azure DevOps, enabling automatic code analysis as part of the build and deployment process.
+
+Continuous Feedback: 
+
+By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback on code quality, allowing them to make informed decisions and prioritize technical debt reduction efforts.
 
