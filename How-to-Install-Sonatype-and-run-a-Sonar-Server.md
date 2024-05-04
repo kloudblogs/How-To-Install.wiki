@@ -2,4 +2,4 @@
 
 <img width="821" height="260" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/354a0627-c6a3-4db6-be07-63da6218c017">
 
-**In this document we will see a step by step guide on how to install Sonatype and run a sonar server on Cent OS**
+**In this document we will see a step by step guide on how to install Sonatype and run a sonar server on Ubuntu OS**
