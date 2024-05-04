@@ -4,11 +4,11 @@
 
 **In this document we will see a step by step guide on how to install Sonatype and run a sonar server on Ubuntu OS**
 
-What is SonarQube?
+**What is SonarQube?**
 
 SonarQube is an open-source platform used for continuous inspection of code quality to perform automatic reviews with static code analysis to detect bugs, code smells, and security vulnerabilities in your codebase. It provides insights into the health and maintainability of your code, helping teams deliver better software.
 
-Role of SonarQube in CI/CD:
+**Role of SonarQube in CI/CD:**
 
 In a CI/CD pipeline, SonarQube plays several crucial roles:
 
