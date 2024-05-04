@@ -32,7 +32,9 @@ By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback
 
 1. Run a ubuntu instance and login to it.
 
-2. Update the repositories by running _sudo apt-get update_
+2. Update the repositories by running 
+
+  ` sudo apt-get update`
 
 3. Install Open JDK 17 using below command.
 
