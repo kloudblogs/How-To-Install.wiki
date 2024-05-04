@@ -40,4 +40,57 @@ By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback
 
  `sudo apt-get install openjdk-17-jre`
 
-  
+4. SonarQube needs a database . We will install PostgreSQL .
+   
+      1. First add GPG key of PostgreSQL repository by running following command
+
+               `wget -q https://www.postgresql.org/media/keys/ACCC4CF8.asc -O - | sudo apt-key add -`
+
+      2. Add the PostgreSQL repository for Ubuntu
+
+               `sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list'`
+
+       3. Now let's update ubuntu repository package index
+
+               `sudo apt-get update`
+    
+
+     4. Let's install PostgreSQl 15 by running below command
+
+             `sudo apt install postgresql-15`
+
+     5. Check if Postgresql service is enabled by running below command. It should show enabled
+
+             `sudo systemctl is-enabled postgresql`
+     6. Check if Postgresql service status running below command. It should show the status
+
+             `sudo systemctl status postgresql`
+
+<img width="628" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/992fae3e-b63e-495b-98d1-35b934f1f3d7">
+
+       7. Now we need to create database and user for SonarQube. Let's login to to the PostgreSQL shell using below command
+                   
+             `sudo -u postgres psql`
+
+
+       8. Now, run the following PostgreSQL queries to create a new database and user for SnonarQube. In this example, you will create the PostgreSQL database and user 'sonarqube'.
+
+             `CREATE USER sonarqube WITH PASSWORD 'Password';`
+             `CREATE DATABASE sonarqube OWNER sonarqube;`
+             `GRANT ALL PRIVILEGES ON DATABASE sonarqube TO sonarqube;`
+
+       9. Now lets check the database and users
+       
+          ` \l`
+          ` \du`
+      
+<img width="570" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/78a69830-183e-488e-a55b-d54802721879">
+
+      10. Logout from PostgreSQL shell using below command
+           
+        `  \q`
+                 
+
+
+
+ 
