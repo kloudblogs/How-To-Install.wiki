@@ -28,3 +28,8 @@ Continuous Feedback:
 
 By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback on code quality, allowing them to make informed decisions and prioritize technical debt reduction efforts.
 
+**Installation Steps:**
+
+1. Run a ubuntu instance and login to it.
+
+2. Update the repositories by running _sudo apt update_
