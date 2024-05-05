@@ -203,6 +203,21 @@ By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback
       15. Check the status of SonarQube by running below command
 
          `sudo systemctl status sonarqube`
+
+     16. Now we can install nginx as a reverse proxy on this server so that we will accept request on default http port and forward it to 9000.This can be done for security concerns or to consolidate multiple disparate applications.
+
+     17. Install Nginx webserver in Ubuntu using below command.
+
+            sudo apt-get install nginx
+ 
+    18. Verify if nginx service is enabled by running below command
+
+          sudo systemctl is-enabled nginx
+
+    19. Verify the status of nginx using below command
+
+         sudo systemctl status nginx
+
    
 
  
