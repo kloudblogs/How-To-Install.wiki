@@ -5,4 +5,6 @@
 **In this document we will see a step by step guide on how to install Nexus on Cent OS**
 
 1. Launch your centos instance and login to it.
-2. 
+2. Install openjdk 8 using below command
+
+     `sudo yum install java-1.8.0-openjdk.x86_64 wget -y`  
