@@ -8,4 +8,4 @@
 
 Nginx is a high-performance web server and reverse proxy server. It's known for its speed, reliability, and scalability, making it popular for serving web content and handling high-traffic websites. When used as a reverse proxy, Nginx sits between clients and backend servers, forwarding client requests to the appropriate backend servers and returning the responses to clients.
 
-<img width="621" height="260" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/b8d393ea-b1e9-4df0-a273-543d9e69aed4">
+<img width="621" height="160" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/b8d393ea-b1e9-4df0-a273-543d9e69aed4">
