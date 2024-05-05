@@ -204,19 +204,19 @@ By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback
 
          `sudo systemctl status sonarqube`
 
-     16. Now we can install nginx as a reverse proxy on this server so that we will accept request on default http port and forward it to 9000.This can be done for security concerns or to consolidate multiple disparate applications.
 
-     17. Install Nginx webserver in Ubuntu using below command.
+    16. Open your browser and type http:host-ip:9000. You should something like below if your sonar-server is up and running.
 
-            sudo apt-get install nginx
- 
-    18. Verify if nginx service is enabled by running below command
 
-          sudo systemctl is-enabled nginx
+           
+<img width="653" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/4a831351-7883-435d-b607-1dec411bd066">
 
-    19. Verify the status of nginx using below command
+   17. The default username and password is admin/admin. Login using admin/admin and reset your password.
 
-         sudo systemctl status nginx
+
+<img width="683" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/ba57046b-2cfc-4314-8fae-559f57995838">
+
+
 
    
 
