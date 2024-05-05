@@ -78,3 +78,8 @@ sudo ln -s /etc/nginx/sites-available/sonarqube.conf /etc/nginx/sites-enabled/
  10. Reload nginx
      sudo systemctl reload nginx
 
+11. Now open your favourite browser and type http://your-ip. If you see something like below then your nginx webserver is up and running
+
+<img width="641" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/a6173a57-41b8-418a-b1fd-74df6f6ed539">
+
+
