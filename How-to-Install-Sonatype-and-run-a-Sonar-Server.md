@@ -92,54 +92,54 @@ By integrating SonarQube into CI/CD pipelines, teams receive continuous feedback
 5. Now lets install SonarQube 
      
 
-       1. SonarQube needs dedicated user. Run below command to create a User
+1. SonarQube needs dedicated user. Run below command to create a User
              
-                      ` sudo useradd -b /opt/sonarqube -s /bin/bash sonarqube `     
+         sudo useradd -b /opt/sonarqube -s /bin/bash sonarqube
 
-     2. The SonarQube required the kernel parameter vm.max_map_count to be greater than '524288' and the fx.file-max to be greater than '131072'. Lets open the /etc/sysctl.conf file in VIM editor and add below properties and save the file.
+2. The SonarQube required the kernel parameter vm.max_map_count to be greater than '524288' and the fx.file-max to be greater than '131072'. Lets open the /etc/sysctl.conf file in VIM editor and add below properties and save the file.
 
-       `sudo vim /etc/sysctl.conf`
+    sudo vim /etc/sysctl.conf
 
    Properties: 
        vm.max_map_count=524288
        fs.file-max=131072 
 
-    3. Run the sysctl command below to apply new changes on the '/etc/sysctl.conf' file.
+3. Run the sysctl command below to apply new changes on the '/etc/sysctl.conf' file.
 
-        `sudo sysctl --system`
+   sudo sysctl --system
 
-   4.  Create a new config file '/etc/security/limits.d/99-sonarqube.conf' using the following command.
+4.  Create a new config file '/etc/security/limits.d/99-sonarqube.conf' using the following command.
 
-     ` sudo vim /etc/security/limits.d/99-sonarqube.conf`
+     sudo vim /etc/security/limits.d/99-sonarqube.conf
 
   and add below configuration to that file
 
     sonarqube   -   nofile   131072
     sonarqube   -   nproc    8192
 
-    5. Install unzip and wget using below command.
+5. Install unzip and wget using below command.
 
-         `sudo apt-get install unzip wget `     
+    sudo apt-get install unzip wget   
 
-    6. Download SonarQube package using below command
+6. Download SonarQube package using below command
 
-       `sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-9.6.1.59531.zip`
+  sudo wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-9.9.5.90363.zip
 
-    7. Unzip Sonarqube zip file
+7. Unzip Sonarqube zip file
 
-      `sudo unzip sonarqube-9.6.1.59531.zip`
+ sudo unzip sonarqube-9.6.1.59531.zip
 
-    8. Move the directory 'sonarqube-9.6.1.59531' to the '/opt/sonarqube' using the below command.
+8. Move the directory 'sonarqube-9.6.1.59531' to the '/opt/sonarqube' using the below command.
 
-     `sudo mv sonarqube-9.6.1.59531 /opt/sonarqube`
+ sudo mv sonarqube-9.6.1.59531 /opt/sonarqube
 
-   9. Change the ownership of the SonarQube installation directory '/opt/sonarqube' to the user 'sonarqube' via the chown command as below.
+9. Change the ownership of the SonarQube installation directory '/opt/sonarqube' to the user 'sonarqube' via the chown command as below.
 
-      `sudo chown -R sonarqube:sonarqube /opt/sonarqube`
+      sudo chown -R sonarqube:sonarqube /opt/sonarqube
 
-   10. First lets add the Postgre database details into SonarQube properties by editing /opt/sonarqube/conf/sonar.properties
+10. First lets add the Postgre database details into SonarQube properties by editing /opt/sonarqube/conf/sonar.properties
 
-     `sudo vim /opt/sonarqube/conf/sonar.properties`
+     sudo vim /opt/sonarqube/conf/sonar.properties
 
     and add below details
 
