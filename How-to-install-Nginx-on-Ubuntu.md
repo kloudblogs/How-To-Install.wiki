@@ -54,6 +54,10 @@ server {
     }
 }
 
+activate the server block configuration 'sonarqube.conf' by creating a symlink of that file to the '/etc/nginx/sites-enabled' directory. Then, verify your Nginx configuration files.
+
+sudo ln -s /etc/nginx/sites-available/sonarqube.conf /etc/nginx/sites-enabled/
+
  7. Test the nginx syntax error by following below command
 
     sudo nginx -t
@@ -63,7 +67,14 @@ server {
      
 <img width="454" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/49de9ca8-11cc-417d-8685-e288135e1d16">
 
+ 8. Enable nginx service
 
- 8. Reload nginx to apply the changes.
+    sudo systemctl enable nginx.service
 
-    sudo systemctl reload nginx
+ 9. Configure the Uncomplicated Firewall (UFW) on a Linux system to allow incoming TCP traffic on ports 80, 9000, and 9001. 
+
+   sudo ufw allow 80,9000,9001/tcp
+
+ 10. Reload nginx
+     sudo systemctl reload nginx
+
