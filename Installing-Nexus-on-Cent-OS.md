@@ -131,3 +131,11 @@ Nexus Repository Manager is a repository manager used for storing and managing s
   
 
 <img width="959" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/b724ced0-cd1f-444d-bd7e-31b9c23b9ec4">
+
+14. Click on login option at the right top corner and you will see that username is admin and password can be retrieved from given location. Cat the file and get the password
+
+   sudo cat /opt/nexus/sonatype-work/nexus3/admin.password
+
+
+<img width="662" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/74143639-35dc-40ce-8e96-0364c16c3a49">
+
