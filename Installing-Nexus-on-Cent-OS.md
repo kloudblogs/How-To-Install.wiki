@@ -129,3 +129,5 @@ Nexus Repository Manager is a repository manager used for storing and managing s
 
 13. If all good then open your favorite browser and add http://host-ip:port, you should see something like below
   
+
+<img width="959" alt="image" src="https://github.com/kloudblogs/How-To-Install/assets/166325087/b724ced0-cd1f-444d-bd7e-31b9c23b9ec4">
