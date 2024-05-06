@@ -16,6 +16,8 @@ Nexus Repository Manager is a repository manager used for storing and managing s
 
 1. Launch a t2 medium AWS EC2 instance and choose OS as CentOS 9 or your choice of CentOS 9 and login to it.
 2. If you are launching instance on AWS add the below script as part of user data. 
+
+
            #!/bin/bash
            yum install java-1.8.0-openjdk.x86_64 wget -y
            mkdir -p /opt/nexus/
