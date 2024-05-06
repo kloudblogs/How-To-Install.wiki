@@ -16,23 +16,23 @@ Nexus Repository Manager is a repository manager used for storing and managing s
 
 1. Launch a t2 medium AWS EC2 instance and choose OS as CentOS 9 or your choice of CentOS 9 and login to it.
 2. If you are launching instance on AWS add the below script as part of user data. 
-      #!/bin/bash
-      yum install java-1.8.0-openjdk.x86_64 wget -y   
-      mkdir -p /opt/nexus/   
-      mkdir -p /tmp/nexus/                           
-      cd /tmp/nexus/
-      NEXUSURL="https://download.sonatype.com/nexus/3/latest-unix.tar.gz"
-      wget $NEXUSURL -O nexus.tar.gz
-      sleep 10
-      EXTOUT=`tar xzvf nexus.tar.gz`
-      NEXUSDIR=`echo $EXTOUT | cut -d '/' -f1`
-      sleep 5
-      rm -rf /tmp/nexus/nexus.tar.gz
-      cp -r /tmp/nexus/* /opt/nexus/
-      sleep 5
-      useradd nexus
-      chown -R nexus.nexus /opt/nexus 
-      cat <<EOT>> /etc/systemd/system/nexus.service
+          #!/bin/bash
+          yum install java-1.8.0-openjdk.x86_64 wget -y   
+          mkdir -p /opt/nexus/   
+          mkdir -p /tmp/nexus/                           
+          cd /tmp/nexus/
+          NEXUSURL="https://download.sonatype.com/nexus/3/latest-unix.tar.gz"
+          wget $NEXUSURL -O nexus.tar.gz
+          sleep 10
+          EXTOUT=`tar xzvf nexus.tar.gz`
+          NEXUSDIR=`echo $EXTOUT | cut -d '/' -f1`
+          sleep 5
+          rm -rf /tmp/nexus/nexus.tar.gz
+          cp -r /tmp/nexus/* /opt/nexus/
+          sleep 5
+          useradd nexus
+          chown -R nexus.nexus /opt/nexus 
+          cat <<EOT>> /etc/systemd/system/nexus.service
          [Unit]                                                                          
          Description=nexus service                                                       
          After=network.target                                                            
@@ -50,10 +50,10 @@ Nexus Repository Manager is a repository manager used for storing and managing s
 
          EOT
 
-    echo 'run_as_user="nexus"' > /opt/nexus/$NEXUSDIR/bin/nexus.rc
-    systemctl daemon-reload
-    systemctl start nexus
-    systemctl enable nexus
+         echo 'run_as_user="nexus"' > /opt/nexus/$NEXUSDIR/bin/nexus.rc
+         systemctl daemon-reload
+         systemctl start nexus
+         systemctl enable nexus
 
 2. If you are using any other system of CentOS run the below commands one by one.
    
